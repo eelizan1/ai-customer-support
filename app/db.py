@@ -81,3 +81,21 @@ def save_message(
             """,
             (ticket_id, gmail_message_id, direction, from_address, body),
         )
+
+
+def list_sections() -> list[str]:
+    """Names of the knowledge base sections, in alphabetical order."""
+    with connect() as conn:
+        rows = conn.execute(
+            "select section from knowledge_base group by section order by section"
+        ).fetchall()
+    return [row["section"] for row in rows]
+
+
+def get_section(section: str) -> list[dict]:
+    """All entries of one section. Empty when the section does not exist."""
+    with connect() as conn:
+        return conn.execute(
+            "select title, content from knowledge_base where section = %s order by id",
+            (section,),
+        ).fetchall()

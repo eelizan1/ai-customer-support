@@ -10,9 +10,13 @@ Read the email thread and classify the latest customer message.
 Sections:
 - paddle-boards: inflatable paddle boards, sizes, inflation, leaks, fins, pumps, paddles, leashes
 - shelving: flat-pack bookcases and cube units, assembly, panels, hardware, finishes
-- returns-and-warranty: returns, refunds, and warranty for any product
+- returns-and-warranty: how returns, refunds, and warranty work, for any product
 - shipping: delivery, tracking, and shipping of replacement parts
 - other: anything else
+
+Choose the section by what the customer is asking for, not by how you expect the problem to be solved:
+- If they ask for a return, a refund, or warranty cover, choose returns-and-warranty, even if they also describe a product problem.
+- Otherwise, a problem with a product they received belongs to that product's section, even if the solution could be an exchange or a replacement.
 
 Set needs_human to true when the customer:
 - is angry, threatens a bad review, or uses abusive language
